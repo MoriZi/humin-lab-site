@@ -1,0 +1,13 @@
+appearance:
+  mode: dark
+  theme_day: ""
+  theme_night: humin_dark
+
+site:
+  title: "HuMIN Lab"
+  description: "Human Machine Intelligence Lab"
+
+font: humin
+
+branding:
+  logo: "media/humin-logo.svg"

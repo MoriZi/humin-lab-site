@@ -1,0 +1,13 @@
+name = "humin_dark"
+
+[light]
+primary = "#E38CA4"
+background = "#0A0A0B"
+text = "#EEE8E6"
+secondary = "#9AA0A6"
+
+[dark]
+primary = "#E38CA4"
+background = "#0A0A0B"
+text = "#EEE8E6"
+secondary = "#9AA0A6"

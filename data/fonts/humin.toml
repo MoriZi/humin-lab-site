@@ -1,0 +1,5 @@
+name = "humin"
+heading_font = "Playfair Display"
+body_font = "Inter"
+nav_font = "Inter"
+mono_font = "IBM Plex Mono"

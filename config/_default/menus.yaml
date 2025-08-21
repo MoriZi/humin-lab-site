@@ -1,0 +1,19 @@
+main:
+  - name: "home"
+    url: "/"
+    weight: 1
+  - name: "research"
+    url: "#projects"
+    weight: 2
+  - name: "people"
+    url: "#people"
+    weight: 3
+  - name: "publications"
+    url: "#publications"
+    weight: 4
+  - name: "news"
+    url: "#news"
+    weight: 5
+  - name: "contact"
+    url: "#contact"
+    weight: 6
